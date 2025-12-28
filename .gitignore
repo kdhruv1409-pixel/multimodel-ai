@@ -1,0 +1,13 @@
+# Environment Variables (Never commit API keys!)
+.env
+
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Temporary Files
+temp_*
+*.tmp

@@ -1,0 +1,10 @@
+streamlit
+google-generativeai
+qrcode[pil]
+colorthief
+gtts
+python-dotenv
+matplotlib
+Pillow
+requests
+huggingface-hub
